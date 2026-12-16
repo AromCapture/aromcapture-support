@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Email support
+    url: https://github.com/AromCapture/aromcapture-support#email-support
+    about: Get help or ask a privacy question without posting a public issue.

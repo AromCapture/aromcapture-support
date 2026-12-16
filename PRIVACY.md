@@ -27,6 +27,9 @@ Your library remains on your device until you remove photos or delete the app. R
 
 You can manage Photos access in system settings. No tracking permission is needed for the current editing features.
 
+## Support and privacy enquiries
+
+Email [aromcapture@gmail.com](mailto:aromcapture@gmail.com) for help or privacy questions. The email link opens a blank message. If you send it, the support team receives your email address and the content you choose to include. Leave out private photos and sensitive details.
 
 ## Public feedback
 

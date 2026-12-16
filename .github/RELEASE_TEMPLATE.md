@@ -10,4 +10,4 @@ List tested image formats, operating systems and known limits. Include any steps
 
 ## Help
 
-Link to the current public support and privacy pages. Keep diagnostic attachments and private review builds out of public releases.
+For help or privacy questions, email [aromcapture@gmail.com](mailto:aromcapture@gmail.com). See [public issues](https://github.com/AromCapture/aromcapture-support/issues) and the [privacy policy](https://github.com/AromCapture/aromcapture-support/blob/main/PRIVACY.md). Keep diagnostic attachments and private review builds out of public releases.

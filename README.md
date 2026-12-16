@@ -17,6 +17,10 @@ In the app, open **Settings → User Guide** or choose the question mark in the 
 
 A free GitHub account is required to submit an issue. Please search existing reports before opening a new one.
 
+## Email support
+
+For help or privacy questions, email [aromcapture@gmail.com](mailto:aromcapture@gmail.com). You can get in touch without a GitHub account. In AromCapture, open **Settings → Help & Feedback → Email support**. Include the app version and a short description. Leave out private photos, receipts, passwords and other sensitive details.
+
 ## Privacy
 
 Read [how the app handles your photos](PRIVACY.md), our [reporting guidelines](CONTRIBUTING.md) and [security policy](SECURITY.md).
