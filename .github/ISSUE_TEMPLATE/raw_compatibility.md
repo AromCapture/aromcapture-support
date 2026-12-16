@@ -14,7 +14,7 @@ labels: ""
 - RAW size / compression mode:
 - Camera firmware (if known):
 
-## EditTray environment
+## AromCapture environment
 
 - App version/build:
 - Device model:

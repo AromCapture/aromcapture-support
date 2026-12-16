@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an improvement to EditTray
+about: Suggest an improvement to AromCapture
 title: "[Feature] "
 labels: enhancement
 ---

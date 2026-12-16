@@ -1,22 +1,26 @@
-# EditTray Support
+# AromCapture Support
 
 **Refine your captures.**
 
-RAW photo editor for Apple platforms — macOS, iOS and iPadOS.
+Edit RAW and JPEG photos locally on Mac, iPhone and iPad.
 
-This is the public support and feedback tracker for EditTray. The application source code is maintained separately and is not published here.
+This is the public support and feedback tracker for AromCapture. The application source code is maintained separately and is not published here.
 
 ## Get help
 
-- [Browse existing issues](https://github.com/Edittray/edittray-support/issues)
-- [Report a bug](https://github.com/Edittray/edittray-support/issues/new?template=bug_report.md)
-- [Suggest a feature](https://github.com/Edittray/edittray-support/issues/new?template=feature_request.md)
-- [Report RAW compatibility](https://github.com/Edittray/edittray-support/issues/new?template=raw_compatibility.md)
+In the app, open **Settings → User Guide** or choose the question mark in the workspace. Search for a tool or try a lesson on a sample image. **My Albums** and **Smart Albums** were previously called Trays and Smart Trays. Your photos can belong to multiple albums without making extra copies.
+
+- [Browse existing issues](https://github.com/AromCapture/aromcapture-support/issues)
+- [Report a bug](https://github.com/AromCapture/aromcapture-support/issues/new?template=bug_report.md)
+- [Suggest a feature](https://github.com/AromCapture/aromcapture-support/issues/new?template=feature_request.md)
+- [Report RAW compatibility](https://github.com/AromCapture/aromcapture-support/issues/new?template=raw_compatibility.md)
 
 A free GitHub account is required to submit an issue. Please search existing reports before opening a new one.
 
 ## Privacy
 
+Read [how the app handles your photos](PRIVACY.md), our [reporting guidelines](CONTRIBUTING.md) and [security policy](SECURITY.md).
+
 **This tracker is public.** Do not upload private photographs, original RAW files, photo libraries, GPS metadata, personal information, purchase receipts, credentials or unredacted diagnostic logs. If necessary, share a non-sensitive example you have permission to publish, with identifying metadata removed. For App Store billing, use Apple's official support channels.
 
-Feedback helps prioritise improvements but does not guarantee delivery dates. Please keep discussion constructive and related to EditTray.
+Feedback helps prioritise improvements but does not guarantee delivery dates. Please keep discussion constructive and related to AromCapture.

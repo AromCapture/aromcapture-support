@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a problem using EditTray
+about: Report a problem using AromCapture
 title: "[Bug] "
 labels: bug
 ---
@@ -19,7 +19,7 @@ labels: bug
 
 ## Environment
 
-- EditTray version/build:
+- AromCapture version/build:
 - Platform (macOS / iOS / iPadOS):
 - Device model:
 - OS version:
