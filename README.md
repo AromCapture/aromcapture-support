@@ -15,11 +15,11 @@ In the app, open **Settings → User Guide** or choose the question mark in the 
 - [Suggest a feature](https://github.com/AromCapture/aromcapture-support/issues/new?template=feature_request.md)
 - [Report RAW compatibility](https://github.com/AromCapture/aromcapture-support/issues/new?template=raw_compatibility.md)
 
-A free GitHub account is required to submit an issue. Please search existing reports before opening a new one.
+In AromCapture, open **Settings → Help & Feedback**. Select **Browse known issues** to see existing reports or **Report a bug or suggest a feature** to open a public GitHub form. You need a free GitHub account to post. For private questions, use the email link below.
 
 ## Email support
 
-For help or privacy questions, email [aromcapture@gmail.com](mailto:aromcapture@gmail.com). You can get in touch without a GitHub account. In AromCapture, open **Settings → Help & Feedback → Email support**. Include the app version and a short description. Leave out private photos, receipts, passwords and other sensitive details.
+For help or privacy questions, email [aromcapture@gmail.com](mailto:aromcapture@gmail.com). You can get in touch without a GitHub account. Include the app version and a short description. Leave out private photos, receipts, passwords and other sensitive details.
 
 ## Privacy
 
