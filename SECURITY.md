@@ -1,5 +1,5 @@
 # AromCapture security reports
 
-Please keep security concerns out of public issues. If the Security tab offers **Report a vulnerability**, use it to send a private report. Otherwise email [aromcapture@gmail.com](mailto:aromcapture@gmail.com) with a brief, non-sensitive description so we can arrange a private follow-up.
+Do not post security details on the public tracker. If GitHub offers **Report a vulnerability** under Security, use it for a private report. Otherwise, use [GitHub Issues](https://github.com/AromCapture/aromcapture-support/issues) only to ask for a private reporting channel without describing the vulnerability.
 
 Include the affected app and OS versions, a concise description and steps using disposable data. Never include an Apple Account password, verification code, purchase receipt, library, original photo or private key.

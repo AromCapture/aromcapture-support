@@ -1,6 +1,6 @@
 # Helping improve AromCapture
 
-For help outside the public tracker, email [aromcapture@gmail.com](mailto:aromcapture@gmail.com). Leave out sensitive information and attachments.
+For help or general privacy questions, visit [GitHub Issues](https://github.com/AromCapture/aromcapture-support/issues). Reports and replies are public. Keep personal information out of reports.
 
 Search existing reports first. Use the bug, feature or RAW compatibility template linked from [Support](README.md). Include the app build, operating system, image format and the smallest set of steps that shows the problem. For layout problems, include the orientation and whether the window was resized.
 

@@ -5,16 +5,11 @@ AromCapture is designed to edit photographs locally. The app does not require an
 ## Photos, files and edits
 You choose which photos or files to import using system pickers. The app stores imported copies, capture metadata (which can include location), edit settings, thumbnails, presets and export history in its local library. Automatic selections and image processing run on the device. Photo library add access is requested when you save edited copies to Photos. You can also export to Files or create portable backups. Named edit versions, export recipes, filename templates, keywords, captions and copyright details are stored locally. If you include library notes in a rendered copy, the chosen values can also be kept with that export for retries. Select All in Retain metadata includes GPS when available. Loading a recipe leaves location sharing off. Copy Originals to Files preserves every embedded tag in the original, including any location. If you choose to include a capture date or custom text in an exported filename, that information is visible to the recipient or storage provider even when the exported image omits embedded source metadata.
 
-## SD card imports
-Importing from a card copies photos into the local library. If you turn on Remember this card folder on iPhone or iPad, AromCapture saves a reference to the selected folder on this device after a successful import. Choose Settings → SD card → Forget card folder to remove that reference. Your imported photos stay in the library.
+## Folder and SD card imports
+Importing from a folder or card copies photos into the local library. For Files and folder imports, AromCapture checks file contents locally and keeps a progress record with checksums, file sizes and the Album destination. This lets you resume the last interrupted selection when you reopen the source. The record grants no access to files and is cleared on completion or replaced by the next confirmed file import. If you turn on Remember this folder on iPhone or iPad, AromCapture saves a reference to the selected folder on this device after a successful import. Saved Folder opens it for review. Choose Settings → Folder imports → Forget saved folder to remove the reference. Your imported photos stay in the library.
 
 ## Folders you open in place
 When you choose a Files or iCloud Drive folder, copies you add and the JSON edits saved beside each photo are accessible to other people or apps with access to that folder. Edits can include masks and small image patches. Your chosen storage provider handles syncing. Delete both files in Files or Finder to remove them from the folder.
-
-## Camera sessions
-If you choose Camera, AromCapture can read camera files, send shutter and exposure commands at your request and preview an external video feed. It stores the imported still images locally. Live View does not record audio or video. Watching a folder copies new photos for the session without keeping a folder bookmark.
-
-Wireless discovery can ask the system for nearby cameras. If you enter a private Wi-Fi feed address, AromCapture connects to that address to receive a preview. HTTP streams are unencrypted. The app does not save the feed address.
 
 ## Optional updates to Apple Photos
 Sync edits to Photos is off by default. If you enable it when importing eligible JPEG or HEIF stills, AromCapture requests read and write access and stores the link to each selected Photos item on this device. When you switch photos or leave the editor, AromCapture can save a reversible edit to the linked item. Apple Photos may sync that edit to your other devices. Links are excluded from portable backups. Use Stop Syncing to Photos in the editor to end a link. Use Revert to Original in Photos to undo an update there. RAW and Files imports remain independent copies.
@@ -37,7 +32,7 @@ You can manage Photos access in system settings. No tracking permission is neede
 
 ## Support and privacy enquiries
 
-Email [aromcapture@gmail.com](mailto:aromcapture@gmail.com) for help or privacy questions. The email link opens a blank message. If you send it, the support team receives your email address and the content you choose to include. Leave out private photos and sensitive details.
+For help or general privacy questions, visit [GitHub Issues](https://github.com/AromCapture/aromcapture-support/issues). You can read reports without signing in. A GitHub account is required to post. Reports and replies are public. Do not post personal information, photos, location data, receipts, account details or confidential security information.
 
 ## Public feedback
-GitHub issues and suggestions are public. Keep photos, receipts, location data and account details out of reports. See the [reporting guidelines](CONTRIBUTING.md) and [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+GitHub issues and suggestions are public. See the [reporting guidelines](CONTRIBUTING.md) and [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
